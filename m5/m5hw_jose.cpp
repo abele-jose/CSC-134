@@ -4,6 +4,8 @@
 // 11/15/2026
 
 #include <iostream>
+#include <iomanip>
+
 using namespace std;
 
 void question1();
@@ -42,7 +44,7 @@ void question1() {
 
     cout << fixed << setprecision(2);
 
-    cout << "The average rainfar for " << month1 << ", " << month2 << ", and " << month3 << " is " << average << " inches." << endl;
+    cout << "The average rainfall for " << month1 << ", " << month2 << ", and " << month3 << " is " << average << " inches." << endl;
 
 }
 
@@ -58,7 +60,7 @@ void question2() {
     cout << "Enter heigth of block: ";
     cin >> height;
 
-    double volume = width*length*heigth;
+    double volume = width*length*height;
 
     cout << "The volume of the block is: " << volume << endl;
 
@@ -71,25 +73,25 @@ void question3() {
     cin >> number;
 
     if (number == 1 )
-    cout << "The Roman number version of " << number << " is I." << endl;
+    cout << "The Roman numeral version of " << number << " is I." << endl;
     else if (number == 2 )
-    cout << "The Roman number version of " << number << " is II." << endl;
+    cout << "The Roman numeral version of " << number << " is II." << endl;
     else if (number == 3 )
-    cout << "The Roman number version of " << number << " is III." << endl;
+    cout << "The Roman numeral version of " << number << " is III." << endl;
     else if (number == 4 )
-    cout << "The Roman number version of " << number << " is IV." << endl;
+    cout << "The Roman numeral version of " << number << " is IV." << endl;
     else if (number == 5 )
-    cout << "The Roman number version of " << number << " is V." << endl;
+    cout << "The Roman numeral version of " << number << " is V." << endl;
     else if (number == 6 )
-    cout << "The Roman number version of " << number << " is VI." << endl;
+    cout << "The Roman numeral version of " << number << " is VI." << endl;
     else if (number == 7 )
-    cout << "The Roman number version of " << number << " is VII." << endl;
+    cout << "The Roman numeral version of " << number << " is VII." << endl;
     else if (number == 8 )
-    cout << "The Roman number version of " << number << " is VIII." << endl;
+    cout << "The Roman numeral version of " << number << " is VIII." << endl;
     else if (number == 9 )
-    cout << "The Roman number version of " << number << " is IX." << endl;
+    cout << "The Roman numeral version of " << number << " is IX." << endl;
     else if (number == 10 )
-    cout << "The Roman number version of " << number << " is X." << endl;
+    cout << "The Roman numeral version of " << number << " is X." << endl;
     else
     cout << "Invalid number. Please enter a number between 1 and 10." << endl;
 }
