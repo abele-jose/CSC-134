@@ -1,0 +1,10 @@
+Planning:
+
+Base plan will be of hotel. It should have at least 3 other rooms.
+Room ideas: basement, restaurant, guest room.
+Make the hotel abandoned, maybe even haunted.
+
+
+AI Prompts Used:
+
+- "Create a list of ideas for a "Choose Your Own Adventure" type code program."

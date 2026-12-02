@@ -104,7 +104,7 @@ int main() {
 // ============================================================
 // PART 4: GAME STATE
 // ============================================================
-    int currentRoom = ENTRANCE_HALL; // EDIT: start in any room
+    int currentRoom = HOTEL_LOBBY; // EDIT: start in any room
     bool gameRunning = true; // KEEP: the loop runs while this is true
 // ============================================================
 // PART 5: THE GAME LOOP
@@ -137,8 +137,7 @@ int main() {
         string command;
         cout << "\nWhat would you like to do? ";
         if (!(cin >> command)) {
-            break; // KEEP: input ended (Ctrl+D). Stop the loop. Without this
-            line, the game never ends.
+            break; // KEEP: input ended (Ctrl+D). Stop the loop. Without this line, the game never ends.
         }
 // Step 3: act on the command.
 // TRY: type NORTH in capital letters. Why does it fail?
@@ -146,8 +145,7 @@ int main() {
 // Can you replace them with one loop over DIRECTION_NAMES?
         if (command == "north" || command == "n") {
             if (connections[currentRoom][NORTH] != -1) {
-            currentRoom = connections[currentRoom][NORTH]; // move to the new
-            room
+            currentRoom = connections[currentRoom][NORTH]; // move to the new room
             } 
             else {
                 cout << "You can't go that way." << endl;
@@ -182,10 +180,10 @@ int main() {
             } 
             else {
 // EDIT: write your own message.
-                cout << "I don't understand that command." << endl;
+                cout << "The hotel is silent. That command won't help you." << endl;
             }
         }
 // EDIT: write your own goodbye.
-    cout << "Thanks for playing!" << endl;
+    cout << "You leave the hotel, but you hear footsteps behind you..." << endl;
     return 0;
 }
