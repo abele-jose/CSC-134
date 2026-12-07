@@ -1,5 +1,5 @@
 // CSC 134
-// M6HW1 - Project Prototype - Gold
+// Final Project: Holloway Hotel
 // josea
 // 12/2/26
 
