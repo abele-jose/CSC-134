@@ -8,3 +8,7 @@ Make the hotel abandoned, maybe even haunted.
 AI Prompts Used:
 
 - "Create a list of ideas for a "Choose Your Own Adventure" type code program."
+
+- "Create maps for two seperate endings. consider the variables, such as collecting the journal and key."
+
+- "make the layout/map of the room connections more consise. cosider labeling."
